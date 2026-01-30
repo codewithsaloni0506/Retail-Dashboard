@@ -1,6 +1,6 @@
 # Retail Sales Dashboard
 
-An interactive **Excel dashboard** analyzing retail and warehouse sales.  
+An interactive **Excel dashboard** analyzing retail and warehouse sales for a retail dataset.  
 
 ## Features
 - Monthly sales trend analysis (Retail vs Warehouse)
@@ -8,21 +8,21 @@ An interactive **Excel dashboard** analyzing retail and warehouse sales.
 - Top 10 Suppliers
 - Key Performance Indicators (KPIs) for Retail and Warehouse
 - Dynamic slicers for Year, Supplier, and Item Type
-- Professional, recruiter-ready design
+- Clean, professional, recruiter-ready design
 
 ## Tools Used
 - Microsoft Excel
 - Pivot Tables & Charts
 - Slicers for dynamic filtering
 
-## File
-- `Dashboard.xlsx` – main interactive dashboard
-- ## Dashboard Preview
+## Files
+- `Dashboard.xlsx` – main interactive dashboard file
 
-![Dashboard View 1](Dash1.png)
+## Dashboard Preview
 
-![Dashboard View 2](Dash2.png)
+![Dashboard Screenshot 1](Dash1.png)
 
+![Dashboard Screenshot 2](Dash2.png)
 
 ## How to Use
 1. Open `Dashboard.xlsx` in Microsoft Excel.
@@ -31,3 +31,6 @@ An interactive **Excel dashboard** analyzing retail and warehouse sales.
 
 ## Author
 **Saloni Sangode**
+
+## Topics / Tags
+Excel, Dashboard, Data Analysis, Retail Analytics, Pivot Tables, KPIs
