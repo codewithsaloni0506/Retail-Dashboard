@@ -17,6 +17,12 @@ An interactive **Excel dashboard** analyzing retail and warehouse sales.
 
 ## File
 - `Dashboard.xlsx` – main interactive dashboard
+- ## Dashboard Preview
+
+![Dashboard View 1](Dash1.png)
+
+![Dashboard View 2](Dash2.png)
+
 
 ## How to Use
 1. Open `Dashboard.xlsx` in Microsoft Excel.
